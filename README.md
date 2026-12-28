@@ -1,6 +1,6 @@
 # UI Copy Fit · 让文案贴合界面
 
-[`ui-copy-fit`](skills/ui-copy-fit/SKILL.md) 帮助 AI 在开发和评审界面时写好文案。它会先查产品已有的术语，再根据文字所在的位置决定写什么、怎么写，以及哪些话可以省去。
+[`ui-copy-fit`](SKILL.md) 帮助 AI 在开发和评审界面时写好文案。它会先查产品已有的术语，再根据文字所在的位置决定写什么、怎么写，以及哪些话可以省去。
 
 ## 示例
 
@@ -21,10 +21,10 @@
 在项目目录中运行以下命令，按提示选择要使用的 AI 助手。
 
 ```bash
-npx skills add moeou/ui-copy-fit-skill --skill ui-copy-fit
+npx skills add moeou/ui-copy-fit
 ```
 
-也可以把 [`ui-copy-fit` 目录](skills/ui-copy-fit/) 复制到 AI 助手的技能目录中，保留目录名和其中的 `SKILL.md`。
+手动安装时，在 AI 助手的技能目录下新建 `ui-copy-fit` 文件夹，将 [`SKILL.md`](SKILL.md) 保存到其中。
 
 ## 使用
 
